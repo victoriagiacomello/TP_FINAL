@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1781745819 source:c:\proga2026\tp_final_parte_vicky\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"contenido.h"
+
+1781748246 c:\proga2026\tp_final_parte_vicky\contenido.h
+
+1781747317 source:c:\proga2026\tp_final_parte_vicky\contenido.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"contenido.h"
+
